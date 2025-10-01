@@ -2,7 +2,7 @@
 
 The VI Company Front-end Technology Radar.
 
-You can find the [latest version from the `main` branch here](https://radar.thoughtworks.com/?documentId=https://raw.githubusercontent.com/ba55ie/technology-radar/main/radar.json).
+You can find the [latest version from the `main` branch here](https://radar.thoughtworks.com/?documentId=https://raw.githubusercontent.com/vicompany/frontend-techradar/refs/heads/main/radar.json).
 
 ## What's a Technology Radar?
 
